@@ -188,8 +188,7 @@ The dual-sided heat dissipation architecture breaks the computing power limit of
 This report is derived from public technical data and engineering logical deduction, for technical exchange and feasibility discussion only, and does not constitute any practical operational advice.
 
 授权声明 / Licensing Notice
-本方案及配套文档以“知识共享署名-非商业性使用-相同方式共享 4.0 国际许可证”公开。
-商业使用需另行联系作者获取授权。作者保留对未授权商业使用的追责权利。
+**本方案及配套文档以“知识共享署名-非商业性使用-相同方式共享 4.0 国际许可证”公开,商业使用需另行联系作者获取授权。作者保留对未授权商业使用的追责权利。
 
 This work is licensed under CC BY-NC-SA 4.0. Commercial use requires separate permission. The author reserves the right to pursue liability for unauthorized commercial use.
 ---
