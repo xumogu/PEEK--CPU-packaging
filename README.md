@@ -197,5 +197,5 @@ This work is licensed under CC BY-NC-SA 4.0. Commercial use requires separate pe
 **日期 / Date**：2026年7月 / July 2026
 **起草人 / Drafted by**：Xumogu(Chinese Name:徐梓岚)
 **邮箱 / Email**：xumogu1145@163.com
-**包容，开放与创新是互联网精神的基石，感谢大家的收看
+包容，开放与创新是互联网精神的基石，感谢大家的收看
 **Inclusiveness, openness, and innovation are the cornerstones of the internet spirit. Thanks everyone for watching.
